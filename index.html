@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weightlifting Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💪 Lift Tracker</h1>
+            <div class="week-selector">
+                <button id="prevWeek" class="nav-btn">←</button>
+                <span id="weekDisplay">Week 1</span>
+                <button id="nextWeek" class="nav-btn">→</button>
+            </div>
+        </header>
+
+        <nav class="day-tabs">
+            <button class="day-tab active" data-day="0">Day 1</button>
+            <button class="day-tab" data-day="1">Day 2</button>
+            <button class="day-tab" data-day="2">Day 3</button>
+        </nav>
+
+        <main id="workoutContainer">
+            <!-- Workout content will be dynamically generated here -->
+        </main>
+
+        <div class="action-buttons">
+            <button id="resetDay" class="btn-secondary">Reset Day</button>
+            <button id="completeWorkout" class="btn-primary">Complete Workout</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
